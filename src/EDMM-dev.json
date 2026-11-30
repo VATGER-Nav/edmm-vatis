@@ -2208,6 +2208,11 @@
           "variableName": "WINDSHEAR",
           "text": "CAUTION WINDSHEAR REPORTED",
           "voice": "CAUTION, WINDSHEAR REPORTED."
+        },
+        {
+          "variableName": "ACDM",
+          "text": "ACDM IN PROGRESS. REPORT TOBT AT VATS.IM/VDGS",
+          "voice": "A:CDM IN PROGRESS. REPORT TARGET OFF BLOCK TIME AT VATS DOT I M SLASH VDGS."
         }
       ],
       "airportConditionDefinitions": [
@@ -2321,6 +2326,11 @@
         {
           "text": "CONTACT_GROUND",
           "ordinal": 9,
+          "enabled": false
+        },
+        {
+          "text": "ACDM",
+          "ordinal": 10,
           "enabled": false
         }
       ]
