@@ -2522,6 +2522,11 @@
           "voice": "CAUTION, WINDSHEAR REPORTED."
         },
         {
+          "variableName": "ACDM",
+          "text": "ACDM IN PROGRESS. REPORT TOBT AT VATS.IM/VDGS",
+          "voice": "A:CDM IN PROGRESS. REPORT TARGET OFF BLOCK TIME AT VATS DOT I M SLASH VDGS."
+        },
+        {
           "variableName": "RUNUP_SHEDDING",
           "text": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED",
           "voice": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED."
@@ -2642,24 +2647,29 @@
           "enabled": false
         },
         {
-          "text": "BIRDS",
+          "text": "ACDM",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "WINDSHEAR",
+          "text": "BIRDS",
           "ordinal": 11,
           "enabled": false
         },
         {
-          "text": "CONTACT_GROUND",
+          "text": "WINDSHEAR",
           "ordinal": 12,
+          "enabled": false
+        },
+        {
+          "text": "CONTACT_GROUND",
+          "ordinal": 13,
           "onlineCondition": "EDDM_N*GND OR EDDM_S*_GND",
           "enabled": false
         },
         {
           "text": "RUNUP_SHEDDING",
-          "ordinal": 13,
+          "ordinal": 14,
           "enabled": false
         }
       ],
@@ -27113,5 +27123,5 @@
   ],
   "version": 4,
   "updateUrl": "https://raw.githubusercontent.com/VATGER-Nav/edmm-vatis/refs/heads/main/vATIS-EDMM.json",
-  "updateSerial": 2026120200
+  "updateSerial": 2026120201
 }
