@@ -2245,8 +2245,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 123130000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -2463,23 +2463,23 @@
         },
         {
           "variableName": "26L_NIGHT_CLOSURE",
-          "text": "RWY 26L CLSD FM 2100 TILL 0400 UTC",
-          "voice": "RUNWAY ^26 LEFT CLOSED FROM ^2100 TILL ^0400 UTC."
+          "text": "RWY 26L CLSD FM 2200 TILL 0500 UTC",
+          "voice": "RUNWAY ^26 LEFT CLOSED FROM ^2200 TILL ^0500 UTC."
         },
         {
           "variableName": "26R_NIGHT_CLOSURE",
-          "text": "RWY 26R CLSD FM 2100 TILL 0400 UTC",
-          "voice": "RUNWAY ^26 RIGHT CLOSED FROM ^2100 TILL ^0400 UTC."
+          "text": "RWY 26R CLSD FM 2200 TILL 0500 UTC",
+          "voice": "RUNWAY ^26 RIGHT CLOSED FROM ^2200 TILL ^0500 UTC."
         },
         {
           "variableName": "08L_NIGHT_CLOSURE",
-          "text": "RWY 08L CLSD FM 2100 TILL 0400 UTC",
-          "voice": "RUNWAY ^08 LEFT CLOSED FROM ^2100 TILL ^0400 UTC."
+          "text": "RWY 08L CLSD FM 2200 TILL 0500 UTC",
+          "voice": "RUNWAY ^08 LEFT CLOSED FROM ^2200 TILL ^0500 UTC."
         },
         {
           "variableName": "08R_NIGHT_CLOSURE",
-          "text": "RWY 08R CLSD FM 2100 TILL 0400 UTC",
-          "voice": "RUNWAY ^08 RIGHT CLOSED FROM ^2100 TILL ^0400 UTC."
+          "text": "RWY 08R CLSD FM 2200 TILL 0500 UTC",
+          "voice": "RUNWAY ^08 RIGHT CLOSED FROM ^2200 TILL ^0500 UTC."
         },
         {
           "variableName": "LVP",
@@ -2488,12 +2488,12 @@
         },
         {
           "variableName": "LVP_LANDING_26R_DEPARTING_26L",
-          "text": "\r\nMAIN LANDING RWY 26R, DEP RWY 26L",
+          "text": "MAIN LANDING RWY 26R, DEP RWY 26L",
           "voice": "MAIN LANDING RUNWAY ^26 RIGHT, DEPARTURE RUNWAY ^26 LEFT."
         },
         {
           "variableName": "LVP_LANDING_08R_DEPARTING_08L",
-          "text": "\r\nMAIN LANDING RWY 08R, DEP RWY 08L",
+          "text": "MAIN LANDING RWY 08R, DEP RWY 08L",
           "voice": "MAIN LANDING RUNWAY ^08 RIGHT, DEPARTURE RUNWAY ^08 LEFT."
         },
         {
@@ -2520,6 +2520,11 @@
           "variableName": "WINDSHEAR",
           "text": "CAUTION WINDSHEAR REPORTED",
           "voice": "CAUTION, WINDSHEAR REPORTED."
+        },
+        {
+          "variableName": "RUNUP_SHEDDING",
+          "text": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED",
+          "voice": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED."
         }
       ],
       "patterns": [],
@@ -2617,23 +2622,44 @@
           "enabled": false
         },
         {
-          "text": "ILS26R_MAINT",
+          "text": "26R_NIGHT_CLOSURE",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "BIRDS",
+          "text": "08L_NIGHT_CLOSURE",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "WINDSHEAR",
+          "text": "08R_NIGHT_CLOSURE",
           "ordinal": 8,
           "enabled": false
         },
         {
-          "text": "CONTACT_GROUND",
+          "text": "ILS26R_MAINT",
           "ordinal": 9,
+          "enabled": false
+        },
+        {
+          "text": "BIRDS",
+          "ordinal": 10,
+          "enabled": false
+        },
+        {
+          "text": "WINDSHEAR",
+          "ordinal": 11,
+          "enabled": false
+        },
+        {
+          "text": "CONTACT_GROUND",
+          "ordinal": 12,
+          "onlineCondition": "EDDM_N*GND OR EDDM_S*_GND",
+          "enabled": false
+        },
+        {
+          "text": "RUNUP_SHEDDING",
+          "ordinal": 13,
           "enabled": false
         }
       ],
@@ -4886,8 +4912,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 123955000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -5078,22 +5104,22 @@
         },
         {
           "variableName": "LVP_LANDING_26R_DEPARTING_26L",
-          "text": "\r\nMAIN LANDING RWY 26R, DEP RWY 26L",
+          "text": "MAIN LANDING RWY 26R, DEP RWY 26L",
           "voice": "MAIN LANDING RUNWAY ^26 RIGHT, DEPARTURE RUNWAY ^26 LEFT."
         },
         {
           "variableName": "LVP_LANDING_26L_DEPARTING_26R",
-          "text": "\r\nMAIN LANDING RWY 26L, DEP RWY 26R",
+          "text": "MAIN LANDING RWY 26L, DEP RWY 26R",
           "voice": "MAIN LANDING RUNWAY ^26 LEFT, DEPARTURE RUNWAY ^26 RIGHT."
         },
         {
           "variableName": "LVP_LANDING_08L_DEPARTING_08R",
-          "text": "\r\nMAIN LANDING RWY 08L, DEP RWY 08R",
+          "text": "MAIN LANDING RWY 08L, DEP RWY 08R",
           "voice": "MAIN LANDING RUNWAY ^08 LEFT, DEPARTURE RUNWAY ^08 RIGHT."
         },
         {
           "variableName": "LVP_LANDING_08R_DEPARTING_08L",
-          "text": "\r\nMAIN LANDING RWY 08R, DEP RWY 08L",
+          "text": "MAIN LANDING RWY 08R, DEP RWY 08L",
           "voice": "MAIN LANDING RUNWAY ^08 RIGHT, DEPARTURE RUNWAY ^08 LEFT."
         },
         {
@@ -7451,8 +7477,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 123080000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -7643,17 +7669,17 @@
           "enabled": false
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "\r\nLVP",
+          "text": "LVP",
           "ordinal": 8,
           "enabled": false
         }
@@ -9907,8 +9933,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 118880000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -12385,8 +12411,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 133455000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -12575,22 +12601,22 @@
           "enabled": false
         },
         {
-          "text": "\r\nTMZ_ACTIVE",
+          "text": "TMZ_ACTIVE",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "\r\nTMZ_INACTIVE",
+          "text": "TMZ_INACTIVE",
           "ordinal": 8,
           "enabled": true
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 10,
           "enabled": false
         }
@@ -14844,8 +14870,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 119665000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -14989,12 +15015,12 @@
           "enabled": false
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 7,
           "enabled": false
         }
@@ -17248,8 +17274,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 126580000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -17392,12 +17418,12 @@
           "enabled": false
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 4,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 5,
           "enabled": false
         }
@@ -19651,8 +19677,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 118855000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -19831,12 +19857,12 @@
           "enabled": false
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 10,
           "enabled": false
         }
@@ -22090,8 +22116,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 129605000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -22272,17 +22298,17 @@
           "enabled": false
         },
         {
-          "text": "\r\nLVP",
+          "text": "LVP",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 11,
           "enabled": false
         }
@@ -24536,8 +24562,8 @@
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 123780000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
@@ -24641,19 +24667,19 @@
           "enabled": false
         },
         {
-          "text": "\r\nDEP28",
+          "text": "DEP28",
           "ordinal": 4,
           "enabled": true
         }
       ],
       "notamDefinitions": [
         {
-          "text": "\r\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 1,
           "enabled": false
         },
         {
-          "text": "\r\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 2,
           "enabled": false
         }
@@ -26901,14 +26927,14 @@
           "autoIncludeClosingStatement": true,
           "template": {
             "text": "",
-            "voice": "INFORMATION {letter|word}, OUT."
+            "voice": "ACKNOWLEDGE INFORMATION {letter|word}."
           }
         }
       },
       "notamsBeforeFreeText": true,
       "airportConditionsBeforeFreeText": true,
-      "notamsSeparator": ". ",
-      "airportConditionsSeparator": ". ",
+      "notamsSeparator": "\r\n",
+      "airportConditionsSeparator": "\r\n",
       "frequency": 118865000,
       "useDecimalTerminology": true,
       "randomizeAtisLetterOnConnect": false,
