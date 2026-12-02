@@ -2530,6 +2530,11 @@
           "variableName": "RUNUP_SHEDDING",
           "text": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED",
           "voice": "ADVISE ON FIRST CONTACT IF RUN UP OR ICE SHEDDING IS REQUIRED."
+        },
+        {
+          "variableName": "DEICE",
+          "text": "FOR DEICING REQUEST CONTACT 121.990",
+          "voice": "FOR DEICING REQUEST CONTACT 121.990."
         }
       ],
       "patterns": [],
@@ -2665,12 +2670,18 @@
           "text": "CONTACT_GROUND",
           "ordinal": 13,
           "onlineCondition": "EDDM_N*GND OR EDDM_S*_GND",
-          "enabled": false
+          "enabled": true
         },
         {
           "text": "RUNUP_SHEDDING",
           "ordinal": 14,
           "enabled": false
+        },
+        {
+          "text": "DEICE",
+          "ordinal": 15,
+          "onlineCondition": "EDDM_I_GND",
+          "enabled": true
         }
       ],
       "datisTextReplacements": [],
