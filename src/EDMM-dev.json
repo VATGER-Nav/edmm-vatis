@@ -26915,80 +26915,16 @@
       "atisVoice": {
         "useTextToSpeech": true,
         "useWavPack": false,
-        "voice": "UK Male",
+        "voice": "US Female",
         "speechRate": 140
       },
       "presets": [
-        {
-          "id": "3e5e213a-fef0-4059-810b-da89ffcb33ab",
-          "name": "24R + 24L",
-          "airportConditions": "",
-          "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_24R_24L\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
-          "externalGenerator": {
-            "enabled": false,
-            "textUrl": "",
-            "voiceUrl": "",
-            "arrival": "",
-            "departure": "",
-            "approaches": "",
-            "remarks": ""
-          }
-        },
-        {
-          "id": "a208cc8a-5d66-4ec1-a775-d2c6379d74d6",
-          "name": "06L + 06R",
-          "airportConditions": "",
-          "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_06L_06R\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
-          "externalGenerator": {
-            "enabled": false,
-            "textUrl": "",
-            "voiceUrl": "",
-            "arrival": "",
-            "departure": "",
-            "approaches": "",
-            "remarks": ""
-          }
-        },
-        {
-          "id": "eba3d9b8-0824-4a29-b5ba-3b0f0292e6e1",
-          "name": "24R",
-          "airportConditions": "",
-          "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_24R\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
-          "externalGenerator": {
-            "enabled": false,
-            "textUrl": "",
-            "voiceUrl": "",
-            "arrival": "",
-            "departure": "",
-            "approaches": "",
-            "remarks": ""
-          }
-        },
         {
           "id": "65fcadad-a9d9-43e8-a952-455512ed5fa2",
           "name": "24L",
           "airportConditions": "",
           "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_24L\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
-          "externalGenerator": {
-            "enabled": false,
-            "textUrl": "",
-            "voiceUrl": "",
-            "arrival": "",
-            "departure": "",
-            "approaches": "",
-            "remarks": ""
-          }
-        },
-        {
-          "id": "6e1fedf0-2db1-4648-b182-bca7e2c7c391",
-          "name": "06L",
-          "airportConditions": "",
-          "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_06L\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
+          "template": "ETSI [ATIS_CODE] [TIME]\r\nMIL_REGULATIONS\r\n[ARPT_COND]\r\nRWY_24L\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -27004,7 +26940,7 @@
           "name": "06R",
           "airportConditions": "",
           "notams": "",
-          "template": "ETSI [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\nRWY_06R\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
+          "template": "ETSI [ATIS_CODE] [TIME]\r\nMIL_REGULATIONS\r\n[ARPT_COND]\r\nRWY_06R\r\n[NOTAMS]\r\n[TL]\r\n[WIND] \r\n[VIS] [RVR]\r\n[PRESENT_WX] [CLOUDS] [RECENT_WX]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -27020,7 +26956,7 @@
         {
           "variableName": "ETSI",
           "text": "ATIS ETSI",
-          "voice": "INGOLSTADT INFORMATION"
+          "voice": "INGOLSTADT ATIS INFORMATION"
         },
         {
           "variableName": "RWY_24R_24L",
@@ -27061,6 +26997,41 @@
           "variableName": "WINDSHEAR",
           "text": "CAUTION WINDSHEAR REPORTED",
           "voice": "CAUTION, WINDSHEAR REPORTED."
+        },
+        {
+          "variableName": "MIL_REGULATIONS",
+          "text": "AD OPERATED UNDER MILITARY REGULATIONS",
+          "voice": "AERODROME OPERATED UNDER MILITARY REGULATIONS."
+        },
+        {
+          "variableName": "CABLE_2_06R",
+          "text": "JET ARRESTMENT CABLE 2 INSTALLED 1303 FT BEYOND THR",
+          "voice": "JET ARRESTMENT CABLE NUMBER 2 INSTALLED, ^1303 FT BEYOND THRESHOLD."
+        },
+        {
+          "variableName": "CABLE_3_06R",
+          "text": "JET ARRESTMENT CABLE 3 INSTALLED 1524 FT BEFORE END OF RWY",
+          "voice": "JET ARRESTMENT CABLE NUMBER 3 INSTALLED, ^1524 FT BEFORE END OF RUNWAY."
+        },
+        {
+          "variableName": "CABLE_4_06R",
+          "text": "JET ARRESTMENT CABLE 4 INSTALLED 48 FT BEFORE END OF RWY",
+          "voice": "JET ARRESTMENT CABLE NUMBER 4 INSTALLED, ^48 FT BEFORE END OF RUNWAY."
+        },
+        {
+          "variableName": "CABLE_2_24L",
+          "text": "JET ARRESTMENT CABLE 2 INSTALLED 1524 FT BEYOND THR",
+          "voice": "JET ARRESTMENT CABLE NUMBER 2 INSTALLED, ^1524 FT BEYOND THRESHOLD."
+        },
+        {
+          "variableName": "CABLE_3_24L",
+          "text": "JET ARRESTMENT CABLE 3 INSTALLED 1303 FT BEFORE END OF RWY",
+          "voice": "JET ARRESTMENT CABLE NUMBER 3 INSTALLED, ^1303 FT BEFORE END OF RUNWAY."
+        },
+        {
+          "variableName": "CABLE_4_24L",
+          "text": "JET ARRESTMENT CABLE 4 INSTALLED 21 FT BEFORE END OF RWY",
+          "voice": "JET ARRESTMENT CABLE NUMBER 4 INSTALLED, ^21 FT BEFORE END OF RUNWAY."
         }
       ],
       "patterns": [],
@@ -27074,6 +27045,36 @@
         {
           "text": "BIRDS",
           "ordinal": 2,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_2_06R",
+          "ordinal": 3,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_3_06R",
+          "ordinal": 4,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_4_06R",
+          "ordinal": 5,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_2_24L",
+          "ordinal": 6,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_3_24L",
+          "ordinal": 7,
+          "enabled": false
+        },
+        {
+          "text": "CABLE_4_24L",
+          "ordinal": 8,
           "enabled": false
         }
       ],

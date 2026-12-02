@@ -1,0 +1,9 @@
+{
+  "closingStatement": {
+    "autoIncludeClosingStatement": true,
+    "template": {
+      "text": "",
+      "voice": "ACKNOWLEDGE INFORMATION {letter|word}."
+    }
+  }
+}
