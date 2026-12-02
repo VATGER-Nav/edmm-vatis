@@ -11,6 +11,7 @@
   },
   "surfaceWind": {
     "speakLeadingZero": false,
+    "speakWindSpeedGroupFormat": false,
     "magneticVariation": {
       "enabled": false,
       "magneticDegrees": 0
@@ -51,6 +52,58 @@
         "text": "{wind}",
         "voice": "WIND CALM"
       }
+    },
+    "variableFormats": {
+      "wind_dir": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "wind_spd": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "wind_gust": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "wind_vmin": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "wind_vmax": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      }
     }
   },
   "visibility": {
@@ -62,19 +115,81 @@
     "southWest": "south-west",
     "west": "west",
     "northWest": "north-west",
-    "unlimitedVisibilityVoice": "visibility 10 kilometers",
-    "unlimitedVisibilityText": "9999",
-    "includeVisibilitySuffix": true,
-    "metersCutoff": 5000,
+    "directionText": {
+      "N": "N",
+      "NE": "NE",
+      "E": "E",
+      "SE": "SE",
+      "S": "S",
+      "SW": "SW",
+      "W": "W",
+      "NW": "NW"
+    },
+    "formatRules": [
+      {
+        "fromMeters": 0,
+        "text": "{raw}",
+        "voice": "{m} meters"
+      },
+      {
+        "fromMeters": 5001,
+        "text": "{raw}",
+        "voice": "{km} kilometers"
+      },
+      {
+        "fromMeters": 9999,
+        "text": "9999",
+        "voice": "10 kilometers"
+      }
+    ],
+    "cavokVoice": "CAVOK",
+    "cavokText": "CAVOK",
+    "fractionVoice": {
+      "M1/4SM": "less than one quarter.",
+      "1 1/8SM": "one and one eighth.",
+      "1 1/4SM": "one and one quarter.",
+      "1 3/8SM": "one and three eighths.",
+      "1 1/2SM": "one and one half.",
+      "1 5/8SM": "one and five eighths.",
+      "1 3/4SM": "one and three quarters.",
+      "1 7/8SM": "one and seven eighths.",
+      "2 1/4SM": "two and one quarter.",
+      "2 1/2SM": "two and one half.",
+      "2 3/4SM": "two and three quarters.",
+      "1/16SM": "one sixteenth.",
+      "1/8SM": "one eighth.",
+      "3/16SM": "three sixteenths.",
+      "1/4SM": "one quarter.",
+      "5/16SM": "five sixteenths.",
+      "3/8SM": "three eighths.",
+      "1/2SM": "one half.",
+      "5/8SM": "five eighths.",
+      "3/4SM": "three quarters.",
+      "7/8SM": "seven eighths."
+    },
     "template": {
       "text": "{visibility}",
       "voice": "VISIBILITY {visibility}"
     }
   },
   "runwayVisualRange": {
+    "spokenText": "R-V-R",
     "neutralTendency": "Neutral",
     "goingUpTendency": "Upgrading",
     "goingDownTendency": "Downgrading",
+    "tendencyText": {
+      "N": "N",
+      "U": "U",
+      "D": "D"
+    },
+    "voicePhrases": {
+      "Less than": "less than {value}",
+      "More than": "more than {value}",
+      "Variable": "variable between {min} and {max}",
+      "Variable, less than": "variable from less than {min} to {max}",
+      "Variable to greater than": "{min} variable to greater than {max}",
+      "Variable, less than to greater than": "variable from less than {min} to greater than {max}"
+    },
     "template": {}
   },
   "presentWeather": {
@@ -1789,6 +1904,10 @@
       "text": "///",
       "voice": "cloud height not available"
     },
+    "undeterminedVerticalVisibility": {
+      "text": "undetermined",
+      "voice": "undetermined"
+    },
     "automaticCbDetection": {
       "text": "//////CB",
       "voice": "RADAR DETECTED C-B CLOUDS"
@@ -1796,23 +1915,23 @@
     "types": {
       "FEW": {
         "text": "FEW{altitude}{convective}",
-        "voice": "few, {altitude} feet {convective}"
+        "voice": "few, {altitude} {feet} {convective}"
       },
       "SCT": {
         "text": "SCT{altitude}{convective}",
-        "voice": "scattered, {altitude} feet {convective}"
+        "voice": "scattered, {altitude} {feet} {convective}"
       },
       "BKN": {
         "text": "BKN{altitude}{convective}",
-        "voice": "broken, {altitude} feet {convective}"
+        "voice": "broken, {altitude} {feet} {convective}"
       },
       "OVC": {
         "text": "OVC{altitude}{convective}",
-        "voice": "overcast, {altitude} feet {convective}"
+        "voice": "overcast, {altitude} {feet} {convective}"
       },
       "VV": {
         "text": "VV{altitude}",
-        "voice": "vertical visibility {altitude} feet"
+        "voice": "vertical visibility {altitude} {feet}"
       },
       "NSC": {
         "text": "NSC",
@@ -1829,11 +1948,29 @@
       "SKC": {
         "text": "SKC",
         "voice": "sky clear"
+      },
+      "UND": {
+        "text": "{amount}///{convective}",
+        "voice": "{amount} cloud height not available {convective}"
       }
     },
     "convectiveTypes": {
       "CB": "see bee",
       "TCU": "towering cumulus"
+    },
+    "convectiveTypesText": {
+      "CB": "CB",
+      "TCU": "TCU"
+    },
+    "altitudeFormat": {
+      "text": {
+        "style": "Default",
+        "suffix": ""
+      },
+      "voice": {
+        "style": "Default",
+        "suffix": ""
+      }
     },
     "template": {
       "text": "{clouds}",
@@ -1843,6 +1980,16 @@
   "temperature": {
     "usePlusPrefix": false,
     "speakLeadingZero": false,
+    "format": {
+      "text": {
+        "style": "Default",
+        "suffix": ""
+      },
+      "voice": {
+        "style": "Default",
+        "suffix": ""
+      }
+    },
     "template": {
       "text": "T{temp}",
       "voice": "TEMPERATURE {temp}"
@@ -1851,6 +1998,16 @@
   "dewpoint": {
     "usePlusPrefix": false,
     "speakLeadingZero": false,
+    "format": {
+      "text": {
+        "style": "Default",
+        "suffix": ""
+      },
+      "voice": {
+        "style": "Default",
+        "suffix": ""
+      }
+    },
     "template": {
       "text": "DP{dewpoint}",
       "voice": "DEWPOINT {dewpoint}"
@@ -1858,6 +2015,58 @@
   },
   "altimeter": {
     "pronounceDecimal": false,
+    "variableFormats": {
+      "altimeter": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "text": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "inhg": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "hpa": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      },
+      "qfe": {
+        "text": {
+          "style": "Default",
+          "suffix": ""
+        },
+        "voice": {
+          "style": "Default",
+          "suffix": ""
+        }
+      }
+    },
     "template": {
       "text": "QNH{altimeter|hpa}",
       "voice": "QNH {altimeter|hpa} HECTO-PASCALE"
@@ -1870,6 +2079,8 @@
     "becomingVoice": "Becoming",
     "temporaryText": "TREND TEMPO",
     "temporaryVoice": "Temporary",
+    "templateText": "{Trend}",
+    "templateVoice": "TREND, {Trend}",
     "template": {}
   },
   "windShear": {
@@ -1877,6 +2088,103 @@
     "runwayVoice": "Wind Shear Runway {Runway}",
     "allRunwayText": "WS ALL RWY",
     "allRunwayVoice": "Wind Shear All Runways",
+    "template": {}
+  },
+  "runwayCondition": {
+    "textTemplate": "RWY {runway} {deposit} {depth} {friction}",
+    "voiceTemplate": "Runway {runway} {deposit} {depth} {friction}",
+    "terms": {
+      "ClearAndDry": {
+        "text": "CLEAR AND DRY",
+        "voice": "clear and dry"
+      },
+      "Damp": {
+        "text": "DAMP",
+        "voice": "damp"
+      },
+      "Wet": {
+        "text": "WET",
+        "voice": "wet"
+      },
+      "Rime": {
+        "text": "COVERED WITH RIME",
+        "voice": "covered with rime"
+      },
+      "DrySnow": {
+        "text": "COVERED WITH DRY SNOW",
+        "voice": "covered with dry snow"
+      },
+      "WetSnow": {
+        "text": "COVERED WITH WET SNOW",
+        "voice": "covered with wet snow"
+      },
+      "Slush": {
+        "text": "COVERED WITH SLUSH",
+        "voice": "covered with slush"
+      },
+      "Ice": {
+        "text": "COVERED WITH ICE",
+        "voice": "covered with ice"
+      },
+      "CompactedSnow": {
+        "text": "COVERED WITH COMPACTED SNOW",
+        "voice": "covered with compacted snow"
+      },
+      "FrozenRuts": {
+        "text": "FROZEN RUTS",
+        "voice": "frozen ruts"
+      },
+      "NotOperational": {
+        "text": "NOT OPERATIONAL DUE TO DEPOSITS",
+        "voice": "not operational due to deposits"
+      },
+      "DepthMillimeter": {
+        "text": "{value}MM",
+        "voice": "{value} millimeter"
+      },
+      "DepthMillimeters": {
+        "text": "{value}MM",
+        "voice": "{value} millimeters"
+      },
+      "DepthCentimeters": {
+        "text": "{value}CM",
+        "voice": "{value} centimeters"
+      },
+      "FrictionGood": {
+        "text": "FRICTION GOOD",
+        "voice": "estimated surface friction good"
+      },
+      "FrictionMediumToGood": {
+        "text": "FRICTION MEDIUM TO GOOD",
+        "voice": "estimated surface friction medium to good"
+      },
+      "FrictionMedium": {
+        "text": "FRICTION MEDIUM",
+        "voice": "estimated surface friction medium"
+      },
+      "FrictionMediumToPoor": {
+        "text": "FRICTION MEDIUM TO POOR",
+        "voice": "estimated surface friction medium to poor"
+      },
+      "FrictionPoor": {
+        "text": "FRICTION POOR",
+        "voice": "estimated surface friction poor"
+      },
+      "FrictionUnreliable": {
+        "text": "FRICTION UNRELIABLE",
+        "voice": "estimated surface friction unreliable"
+      }
+    },
+    "template": {}
+  },
+  "remarkWind": {
+    "textTemplate": "WIND {height}FT {dir}/{speed}KT",
+    "voiceTemplate": "Wind {height} feet {dir} degrees {speed} knots",
+    "template": {}
+  },
+  "autoObservation": {
+    "textTemplate": "AUTO",
+    "voiceTemplate": "Automatic Observation",
     "template": {}
   },
   "transitionLevel": {
