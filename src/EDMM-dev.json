@@ -2487,12 +2487,12 @@
           "voice": "LOW VISIBILITY PROCEDURES IN OPERATION, CAT 2 AND 3 AVAILABLE."
         },
         {
-          "variableName": "LVP_LANDING_26R_DEPARTING_26L",
+          "variableName": "LANDING_26R_DEPARTING_26L",
           "text": "MAIN LANDING RWY 26R, DEP RWY 26L",
           "voice": "MAIN LANDING RUNWAY ^26 RIGHT, DEPARTURE RUNWAY ^26 LEFT."
         },
         {
-          "variableName": "LVP_LANDING_08R_DEPARTING_08L",
+          "variableName": "LANDING_08R_DEPARTING_08L",
           "text": "MAIN LANDING RWY 08R, DEP RWY 08L",
           "voice": "MAIN LANDING RUNWAY ^08 RIGHT, DEPARTURE RUNWAY ^08 LEFT."
         },
@@ -2612,12 +2612,12 @@
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_26R_DEPARTING_26L",
+          "text": "LANDING_26R_DEPARTING_26L",
           "ordinal": 2,
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_08R_DEPARTING_08L",
+          "text": "LANDING_08R_DEPARTING_08L",
           "ordinal": 3,
           "enabled": false
         },
@@ -5124,22 +5124,22 @@
           "voice": "LOW VISIBILITY PROCEDURES IN OPERATION, CATEGORY 3 AVAILABLE."
         },
         {
-          "variableName": "LVP_LANDING_26R_DEPARTING_26L",
+          "variableName": "LANDING_26R_DEPARTING_26L",
           "text": "MAIN LANDING RWY 26R, DEP RWY 26L",
           "voice": "MAIN LANDING RUNWAY ^26 RIGHT, DEPARTURE RUNWAY ^26 LEFT."
         },
         {
-          "variableName": "LVP_LANDING_26L_DEPARTING_26R",
+          "variableName": "LANDING_26L_DEPARTING_26R",
           "text": "MAIN LANDING RWY 26L, DEP RWY 26R",
           "voice": "MAIN LANDING RUNWAY ^26 LEFT, DEPARTURE RUNWAY ^26 RIGHT."
         },
         {
-          "variableName": "LVP_LANDING_08L_DEPARTING_08R",
+          "variableName": "LANDING_08L_DEPARTING_08R",
           "text": "MAIN LANDING RWY 08L, DEP RWY 08R",
           "voice": "MAIN LANDING RUNWAY ^08 LEFT, DEPARTURE RUNWAY ^08 RIGHT."
         },
         {
-          "variableName": "LVP_LANDING_08R_DEPARTING_08L",
+          "variableName": "LANDING_08R_DEPARTING_08L",
           "text": "MAIN LANDING RWY 08R, DEP RWY 08L",
           "voice": "MAIN LANDING RUNWAY ^08 RIGHT, DEPARTURE RUNWAY ^08 LEFT."
         },
@@ -5199,22 +5199,22 @@
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_26R_DEPARTING_26L",
+          "text": "LANDING_26R_DEPARTING_26L",
           "ordinal": 5,
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_26L_DEPARTING_26R",
+          "text": "LANDING_26L_DEPARTING_26R",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_08L_DEPARTING_08R",
+          "text": "LANDING_08L_DEPARTING_08R",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "LVP_LANDING_08R_DEPARTING_08L",
+          "text": "LANDING_08R_DEPARTING_08L",
           "ordinal": 8,
           "enabled": false
         },
@@ -10153,32 +10153,32 @@
           "enabled": false
         },
         {
-          "text": "\nLVP",
+          "text": "LVP",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "\nD_TMZ_NORTH_AND_SOUTH_ACTIVE",
+          "text": "D_TMZ_NORTH_AND_SOUTH_ACTIVE",
           "ordinal": 8,
           "enabled": false
         },
         {
-          "text": "\nD_TMZ_NORTH_ACTIVE",
+          "text": "D_TMZ_NORTH_ACTIVE",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "\nD_TMZ_SOUTH_ACTIVE",
+          "text": "D_TMZ_SOUTH_ACTIVE",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "\nBIRDS",
+          "text": "BIRDS",
           "ordinal": 11,
           "enabled": false
         },
         {
-          "text": "\nWINDSHEAR",
+          "text": "WINDSHEAR",
           "ordinal": 12,
           "enabled": false
         }
